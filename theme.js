@@ -8,6 +8,8 @@ function getSystemTheme() {
 function applyTheme(mode) {
   const effectiveTheme = mode === 'auto' ? getSystemTheme() : mode;
   root.setAttribute('data-theme', effectiveTheme);
+  root.style.backgroundColor = effectiveTheme === 'dark' ? '#000000' : '#ffffff';
+  root.style.colorScheme = effectiveTheme;
 
   const icon = document.querySelector('#theme-toggle .icon');
   if (icon) icon.textContent = effectiveTheme === 'dark' ? '🌙' : '☀️';
