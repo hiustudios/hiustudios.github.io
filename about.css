@@ -17,20 +17,8 @@
   margin-bottom: 16px;
 }
 
-.team-list {
-  list-style: none;
-}
-
-.team-list li {
-  display: flex;
-  justify-content: space-between;
-  padding: 12px 0;
-  border-bottom: 1px solid var(--border-color);
-  font-size: 15px;
-}
-
-.team-role {
-  opacity: 0.6;
+.contact-main h2.vision-title {
+  margin-top: 48px;
 }
 
 .social-grid {

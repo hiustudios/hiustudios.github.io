@@ -223,11 +223,17 @@ main {
   max-width: 600px;
 }
 
+/* Dots sit in the same row as the prev/next buttons (see .carousel-btn below) */
 .offerings-dots {
+  position: relative;
+  z-index: 1;
   display: flex;
   justify-content: center;
+  align-items: center;
   gap: 8px;
-  padding: 18px 0 20px;
+  height: 56px;
+  margin-top: -56px; /* pull up into the space reserved by .offerings-viewport */
+  padding: 0;
 }
 
 .offerings-dots .dot {
@@ -246,15 +252,15 @@ main {
   transform: scale(1.2);
 }
 
-/* ===== Carousel prev/next buttons ===== */
+/* ===== Carousel prev/next buttons (below the card, either side of the dots) ===== */
 .offerings-viewport {
   position: relative;
+  padding-bottom: 56px; /* reserved row for buttons + dots */
 }
 
 .carousel-btn {
   position: absolute;
-  top: 140px; /* vertical centre of the 280px card image */
-  transform: translateY(-50%);
+  bottom: 8px;
   z-index: 2;
   width: 40px;
   height: 40px;
@@ -272,11 +278,11 @@ main {
 }
 
 .carousel-btn-prev {
-  left: 12px;
+  left: calc(50% - 80px);
 }
 
 .carousel-btn-next {
-  right: 12px;
+  right: calc(50% - 80px);
 }
 
 .carousel-btn:hover {
@@ -324,14 +330,7 @@ main {
   .carousel-btn {
     width: 36px;
     height: 36px;
-  }
-
-  .carousel-btn-prev {
-    left: 8px;
-  }
-
-  .carousel-btn-next {
-    right: 8px;
+    bottom: 10px;
   }
 }
 
