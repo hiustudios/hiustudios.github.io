@@ -58,7 +58,7 @@
   {
     "id": "1",
     "title": "A Name of My Own",
-    "cover": "https://drive.google.com/thumbnail?id=1DxUuIo030F2Qy2JlLCXDNW8DvjC7HCQB&sz=w2000",
+    "cover": "anameofmyown.jpg",
     "year": "2025",
     "artist": "Leonie Elle",
     "born": "16 July 2003",
@@ -86,7 +86,7 @@
   {
     "id": "3",
     "title": "Bloom (Let the Spark Bloom)",
-    "cover": "https://drive.google.com/thumbnail?id=1oVk9xgGjuBFo0z2Oj2Bn9nQf9asLlFUg&sz=w2000",
+    "cover": "bloom.jpg",
     "year": "2026",
     "artist": "Yovianda Rachmaulya",
     "born": "",
@@ -114,7 +114,7 @@
   {
     "id": "5",
     "title": "Long Way Home",
-    "cover": "https://drive.google.com/thumbnail?id=1vfL58OLnRUC1idGaOBQizgicNnhq8NfJ&sz=w2000",
+    "cover": "longwayhome.jpg",
     "year": "2025",
     "artist": "Darin Ariqa Khairunnisa",
     "born": "2005",
@@ -128,7 +128,7 @@
   {
     "id": "6",
     "title": "May You Be Softer than the World Was to You",
-    "cover": "https://drive.google.com/thumbnail?id=1U_FAktPKiQW0Pw0oPH4FLbr9m5qprBcS&sz=w2000",
+    "cover": "mayyoubesofter.jpg",
     "year": "2026",
     "artist": "Rayna Putri Adriana (Amore)",
     "born": "",
@@ -141,6 +141,20 @@
   },
   {
     "id": "7",
+    "title": "Mukbang Party with Sprunki",
+    "cover": "mukbangpartywithsprunki.jpg",
+    "year": "2025",
+    "artist": "Adzkia Islamadina",
+    "born": "12 September 2019",
+    "from": "Surabaya, Indonesia",
+    "medium": "Acrylic on Canvas",
+    "dimensions": "60 x 80 cm",
+    "status": "Inner Child 2027 Group Exhibition",
+    "aboutArtwork": "Menonton video mukbang selalu menghadirkan rasa ingin tahu yang polos dan menggiurkan, seolah aroma dan rasanya membuat Adzkia ingin langsung membelinya. Lewat karya ini, Adzkia membiarkan imajinasinya bermain bebas bersama karakter Sprunki: Wenda dan Pinky dengan permen serta kue manis yang legit, Grey yang lahap menyantap makanan laut pedas seperti kepiting, udang, ikan bakar, mi goreng samyang, hingga Orange yang menikmati hidangan Jepang gurih seperti onigiri, sushi, dan nasi kare—persis seperti Adzkia yang akhirnya berani mencicipi sushi setelah menonton mukbang dan menemukan rasa yang begitu lezat. Bagi siapa pun yang melihat lukisan ini, keceriaan dan kelezatan penuh warna tersebut seperti mengajak inner child kita tersenyum dan berani mencoba hal baru lagi. Kalau kamu, makanan lezat apa yang ingin kamu coba demi memanjakan inner child-mu?",
+    "aboutArtist": "Lahir di Surabaya pada 12 September 2019, Adzkia telah menjadikan warna sebagai bahasa pertamanya sejak usia satu tahun. Berawal dari coretan otodidak yang penuh rasa ingin tahu, ia memantapkan langkah berkeseniannya dengan bergabung di Lotus Art Courses pada awal tahun 2025. Meski usianya masih belia, karya-karya Adzkia telah melanglang buana melintasi batas negara melalui berbagai Open Call pameran dan kompetisi internasional—mulai dari Latvia, Serbia, Bulgaria, hingga Jepang dan Korea Selatan—serta turut berpartisipasi dalam ajang Art Jakarta pada Oktober 2026 lalu. Menggunakan cat akrilik dan cat air, hingga bereksperimen dengan kolase manik-manik dan embossing logam, Adzkia menghidupkan dunia imajinasinya, karakter kartun favorit, serta hewan-hewan kesayangannya di atas kanvas. Saksikan perjalanan penuh warna Adzkia melalui Instagram: @adzkia.islamadina."
+  },
+  {
+    "id": "8",
     "title": "My Emotion in Colors",
     "cover": "myemotionincolors.jpg",
     "year": "2025",
@@ -154,9 +168,9 @@
     "aboutArtist": "Lahir di Surabaya pada 12 September 2019, Adzkia Islamadina telah menjadikan warna sebagai bahasa pertamanya sejak usia satu tahun. Berawal dari coretan otodidak yang penuh rasa ingin tahu, ia memantapkan langkah berkeseniannya dengan bergabung di Lotus Art Courses pada awal tahun 2025. Meski usianya masih belia, karya-karya Adzkia telah melanglang buana melintasi batas negara melalui berbagai Open Call pameran dan kompetisi internasional—mulai dari Latvia, Serbia, Bulgaria, hingga Jepang dan Korea Selatan—serta turut berpartisipasi dalam ajang Art Jakarta pada Oktober 2026 lalu. Menggunakan cat akrilik dan cat air, hingga bereksperimen dengan kolase manik-manik dan embossing logam, Adzkia menghidupkan dunia imajinasinya, karakter kartun favorit, serta hewan-hewan kesayangannya di atas kanvas. Saksikan perjalanan penuh warna Adzkia melalui Instagram: @adzkia.islamadina."
   },
   {
-    "id": "8",
+    "id": "9",
     "title": "Once in a Lifetime View",
-    "cover": "https://drive.google.com/thumbnail?id=1YLhxhMcB95haok_6lVBUUonrwGnoRAga&sz=w2000",
+    "cover": "onceinalifetime.jpg",
     "year": "2025",
     "artist": "Jennyfer Angelyn",
     "born": "2005",
